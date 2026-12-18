@@ -1,0 +1,1 @@
+var e=(e,t=0)=>e===null?`—`:`${e.toFixed(t)}%`,t=e=>e.toLocaleString(void 0,{style:`currency`,currency:`USD`,maximumFractionDigits:0}),n=e=>e<720?`Good morning`:e<1080?`Good afternoon`:`Good evening`;export{t as n,e as r,n as t};
